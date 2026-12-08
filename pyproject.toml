@@ -1,14 +1,13 @@
 [tool.poetry]
 name = "machine-learning-reconhecendo-padroes-com-ml"
 version = "0.1.0"
-description = ""
+description = "Classificador de Smartphone vs. Tablet com Machine Learning e Streamlit"
 authors = ["Luís Paulo da Silva de Siqueira <l.paulo333@gmail.com>"]
 readme = "README.md"
 
 [tool.poetry.dependencies]
-python = "^3.12"
-
-
-[build-system]
-requires = ["poetry-core"]
-build-backend = "poetry.core.masonry.api"
+python = ">=3.12"
+pandas = ">=2.2.0"
+openpyxl = ">=3.1.2"
+scikit-learn = ">=1.5.0"
+streamlit = ">=1.38.0"

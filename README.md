@@ -17,11 +17,11 @@ Projeto de **Machine Learning Supervisionado** desenvolvido para classificar dis
 
 | Base de Dados e Métricas | Relatório de Classificação |
 | :---: | :---: |
-| ![Base de Dados e Métricas](assets/print-1.png) | ![Relatório de Classificação](assets/print-2.png) |
+| ![1](assets/print-1.png) | ![2](assets/print-2.png) |
 
 | Previsão: Smartphone | Previsão: Tablet |
 | :---: | :---: |
-| ![Previsão Smartphone](assets/print-3.png) | ![Previsão Tablet](assets/print-4.png) |
+| ![3](assets/print-3.png) | ![4](assets/print-4.png) |
 
 ---
 

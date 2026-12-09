@@ -13,6 +13,18 @@ Projeto de **Machine Learning Supervisionado** desenvolvido para classificar dis
 
 ---
 
+## 🖼️ Demonstração
+
+| Base de Dados e Métricas | Relatório de Classificação |
+| :---: | :---: |
+| ![Base de Dados e Métricas](assets/print-1.png) | ![Relatório de Classificação](assets/print-2.png) |
+
+| Previsão: Smartphone | Previsão: Tablet |
+| :---: | :---: |
+| ![Previsão Smartphone](assets/print-3.png) | ![Previsão Tablet](assets/print-4.png) |
+
+---
+
 ## 🎯 Problema e Objetivo
 
 A distinção entre smartphones de tela grande e tablets compactos depende da combinação entre fator de forma, sistema operacional e capacidade de processamento para aplicações exigentes. Este projeto implementa um fluxo ponta a ponta de ciência de dados para:
@@ -62,10 +74,10 @@ A base `dataset_tablet_smartphone.xlsx` possui **15 amostras** e **4 colunas** (
 
 Durante a execução, o pipeline avalia a capacidade de generalização do modelo no conjunto de teste (`test_size=0.3`, `random_state=42`, `stratify=y`) exibindo:
 
-* **Acurácia Global:** Proporção de acertos sobre o total de amostras de teste.
-* **Matriz de Confusão:** Cruzamento entre classes reais e classes previstas (`Smartphone` vs. `Tablet`).
-* **Relatório de Classificação:** Detalhamento de *Precision*, *Recall* e *F1-Score* por classe.
-* **Confiança da Previsão:** Probabilidade estimada pelo nó folha da árvore (`predict_proba`) para cada simulação feita pelo usuário.
+- **Acurácia Global:** Proporção de acertos sobre o total de amostras de teste.
+- **Matriz de Confusão:** Cruzamento entre classes reais e classes previstas (`Smartphone` vs. `Tablet`).
+- **Relatório de Classificação:** Detalhamento de *Precision*, *Recall* e *F1-Score* por classe.
+- **Confiança da Previsão:** Probabilidade estimada pelo nó folha da árvore (`predict_proba`) para cada simulação feita pelo usuário.
 
 ---
 
@@ -73,6 +85,7 @@ Durante a execução, o pipeline avalia a capacidade de generalização do model
 
 ```text
 Projeto-Machine-Learning-Aprendendo-a-identificar-se-Smartphone-ou-Tablet/
+├── assets/                             # Capturas de tela da aplicação
 ├── app.py                              # Aplicação principal (pipeline ML + interface Streamlit)
 ├── dataset_tablet_smartphone.xlsx      # Base de dados de treinamento e validação
 ├── requirements.txt                    # Dependências para deploy no Streamlit Cloud
@@ -86,20 +99,20 @@ Projeto-Machine-Learning-Aprendendo-a-identificar-se-Smartphone-ou-Tablet/
 
 ## 🛠️ Stack Tecnológica
 
-* **Linguagem:** Python 3.12+
-* **Análise e Manipulação de Dados:** Pandas, OpenPyXL
-* **Machine Learning:** Scikit-Learn
-* **Interface Web:** Streamlit
-* **Gerenciamento de Ambiente:** `uv` / Poetry / `venv`
+- **Linguagem:** Python 3.12+
+- **Análise e Manipulação de Dados:** Pandas, OpenPyXL
+- **Machine Learning:** Scikit-Learn
+- **Interface Web:** Streamlit
+- **Gerenciamento de Ambiente:** `uv` / Poetry / `venv`
 
 ---
 
 ## 🚀 Roadmap de Evolução
 
-* [ ] Ampliar o volume de amostras e incorporar variáveis numéricas contínuas (tamanho de tela em polegadas, peso em gramas e capacidade da bateria em mAh).
-* [ ] Implementar comparação entre múltiplos algoritmos (Random Forest, Regressão Logística e KNN) com validação cruzada (*k-fold*).
-* [ ] Adicionar visualização gráfica da árvore de decisão treinada (`plot_tree`) diretamente na interface.
-* [ ] Criar suíte de testes unitários com `pytest` para validar o carregamento do dataset e o contrato de saída das predições.
+- [ ] Ampliar o volume de amostras e incorporar variáveis numéricas contínuas (tamanho de tela em polegadas, peso em gramas e capacidade da bateria em mAh).
+- [ ] Implementar comparação entre múltiplos algoritmos (Random Forest, Regressão Logística e KNN) com validação cruzada (*k-fold*).
+- [ ] Adicionar visualização gráfica da árvore de decisão treinada (`plot_tree`) diretamente na interface.
+- [ ] Criar suíte de testes unitários com `pytest` para validar o carregamento do dataset e o contrato de saída das predições.
 
 ---
 

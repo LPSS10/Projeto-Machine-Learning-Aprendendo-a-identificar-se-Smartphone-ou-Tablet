@@ -1,5 +1,7 @@
 # 📱 Classificador de Dispositivos: Smartphone vs. Tablet
 
+[![Demo ao Vivo](https://img.shields.io/badge/Demo%20ao%20Vivo-Acessar%20App%20Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://COLE_AQUI_O_LINK_DO_SEU_APP.streamlit.app)
+
 ![Python](https://img.shields.io/badge/Python-3.12%2B-blue?logo=python&logoColor=white)
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-1.5%2B-F7931E?logo=scikitlearn&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-1.38%2B-FF4B4B?logo=streamlit&logoColor=white)
@@ -73,6 +75,7 @@ Durante a execução, o pipeline avalia a capacidade de generalização do model
 Projeto-Machine-Learning-Aprendendo-a-identificar-se-Smartphone-ou-Tablet/
 ├── app.py                              # Aplicação principal (pipeline ML + interface Streamlit)
 ├── dataset_tablet_smartphone.xlsx      # Base de dados de treinamento e validação
+├── requirements.txt                    # Dependências para deploy no Streamlit Cloud
 ├── pyproject.toml                      # Metadados e dependências do projeto
 ├── .gitignore                          # Arquivos e pastas ignorados pelo Git (.venv, caches)
 ├── EXECUCAO.md                         # Manual detalhado de instalação, execução e troubleshooting

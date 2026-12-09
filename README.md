@@ -1,6 +1,6 @@
 # 📱 Classificador de Dispositivos: Smartphone vs. Tablet
 
-[![Demo ao Vivo](https://img.shields.io/badge/Demo%20ao%20Vivo-Acessar%20App%20Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://COLE_AQUI_O_LINK_DO_SEU_APP.streamlit.app)
+[![Demo ao Vivo](https://img.shields.io/badge/Demo%20ao%20Vivo-Acessar%20App%20Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://nsiwyrvfrpxs4nim7fjfpx.streamlit.app/)
 
 ![Python](https://img.shields.io/badge/Python-3.12%2B-blue?logo=python&logoColor=white)
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-1.5%2B-F7931E?logo=scikitlearn&logoColor=white)
